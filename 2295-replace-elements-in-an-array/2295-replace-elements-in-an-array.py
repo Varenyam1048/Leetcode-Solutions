@@ -9,6 +9,8 @@ class Solution:
             nums[idx]=new
             mp[new]=idx
 
+            del mp[old]
+
             
 
         return nums 
